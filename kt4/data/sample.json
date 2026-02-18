@@ -1,0 +1,10 @@
+{
+  "budget": 300,
+  "risk_limit": 0.5,
+  "bond_rate": 0.05,
+  "stocks": [
+    { "id": 1, "cost": 100, "profit": 10 },
+    { "id": 2, "cost": 200, "profit": 30 },
+    { "id": 3, "cost": 150, "profit": 20 }
+  ]
+}

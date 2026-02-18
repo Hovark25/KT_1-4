@@ -1,0 +1,10 @@
+{
+  "name": "kt4-invest-optimizer",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node main.js",
+    "run": "node main.js --file ./data/sample.json"
+  }
+}
